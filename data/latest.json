@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-25T18:58:11.502Z",
+  "fetchedAt": "2026-11-30T17:07:31.687Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -2536,15 +2536,15 @@
       "tip": null
     },
     {
-      "id": "step-5-preview",
-      "name": "Step 5 Preview",
+      "id": "step-5",
+      "name": "Step 5",
       "provider": "StepFun",
       "category": "opensource",
       "tier": null,
       "contextWindow": 1000000,
       "input": 1,
       "output": 2.7,
-      "cachedRead": 0.05,
+      "cachedRead": 0.1,
       "cachedWrite": null,
       "listInput": null,
       "listOutput": null,
@@ -2553,7 +2553,7 @@
       "deal": null,
       "deprecated": false,
       "availability": {
-        "go": true,
+        "go": false,
         "goat": true,
         "pro": true,
         "provider": true,
@@ -2567,14 +2567,13 @@
       "capabilities": {
         "input": [
           "text",
-          "image",
-          "video"
+          "image"
         ],
         "output": [
           "text"
         ],
         "reasoning": true,
-        "toolCall": true
+        "toolCall": false
       },
       "pattern": {
         "input": 800,
