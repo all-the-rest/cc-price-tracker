@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T15:00:47.775Z",
+  "fetchedAt": "2026-12-03T19:10:09.083Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -217,6 +217,59 @@
         ],
         "reasoning": true,
         "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
+    },
+    {
+      "id": "beam-contributor:free",
+      "name": "Beam 1.0 Contributor",
+      "provider": null,
+      "category": "opensource",
+      "tier": null,
+      "contextWindow": 1048576,
+      "input": 0,
+      "output": 0,
+      "cachedRead": 0,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": {
+        "id": "beam-contributor-free",
+        "discountPercent": 100,
+        "free": true,
+        "expires": null,
+        "endsWhen": "while the free tier lasts",
+        "revertNote": null
+      },
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": null,
+        "pro": null
+      },
+      "capabilities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": false
       },
       "pattern": {
         "input": 800,
@@ -1113,7 +1166,7 @@
           "text"
         ],
         "reasoning": true,
-        "toolCall": false
+        "toolCall": true
       },
       "pattern": {
         "input": 800,
@@ -5391,6 +5444,100 @@
       "tip": null
     },
     {
+      "id": "subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "provider": "Subquadratic",
+      "category": "opensource",
+      "tier": null,
+      "contextWindow": 4194304,
+      "input": 0.1,
+      "output": 0.5,
+      "cachedRead": 0.01,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 15,
+        "pro": 25
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": false
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": null
+    },
+    {
+      "id": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "provider": "Thinking Machines",
+      "category": "opensource",
+      "tier": null,
+      "contextWindow": 1000000,
+      "input": 0.3,
+      "output": 1,
+      "cachedRead": 0.03,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 20,
+        "pro": 30
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": null
+    },
+    {
       "id": "inkling-2-mini",
       "name": "Inkling 2 Mini",
       "provider": "Thinking Machines",
@@ -5658,6 +5805,23 @@
         ],
         "reasoning": true,
         "toolCall": true
+      },
+      "note": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
+    },
+    {
+      "id": "beam-contributor:free",
+      "name": "Beam 1.0 Contributor",
+      "availableFrom": "2026-12-03",
+      "until": null,
+      "capabilities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": false,
+        "toolCall": false
       },
       "note": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
     },
