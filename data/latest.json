@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T05:00:37.150Z",
+  "fetchedAt": "2026-12-04T17:05:18.185Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -5407,7 +5407,7 @@
       "input": 1,
       "output": 3,
       "cachedRead": 0.03,
-      "cachedWrite": 1.25,
+      "cachedWrite": null,
       "listInput": null,
       "listOutput": null,
       "listCachedRead": null,
