@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T19:10:09.083Z",
+  "fetchedAt": "2026-12-04T05:00:37.150Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -173,8 +173,8 @@
       "tip": "Free while the preview lasts. Up to 1000 requests a day. Not routed under ZDR."
     },
     {
-      "id": "flint-v1.0:free",
-      "name": "Flint",
+      "id": "flint-v1.1:free",
+      "name": "Flint 1.1",
       "provider": null,
       "category": "opensource",
       "tier": null,
@@ -216,7 +216,7 @@
           "text"
         ],
         "reasoning": true,
-        "toolCall": true
+        "toolCall": false
       },
       "pattern": {
         "input": 800,
@@ -5475,13 +5475,14 @@
       "capabilities": {
         "input": [
           "text",
-          "image"
+          "image",
+          "pdf"
         ],
         "output": [
           "text"
         ],
         "reasoning": true,
-        "toolCall": false
+        "toolCall": true
       },
       "pattern": {
         "input": 800,
@@ -5792,9 +5793,9 @@
       "note": "Free while the preview lasts. Up to 1000 requests a day. Not routed under ZDR."
     },
     {
-      "id": "flint-v1.0:free",
-      "name": "Flint",
-      "availableFrom": "2026-11-17",
+      "id": "flint-v1.1:free",
+      "name": "Flint 1.1",
+      "availableFrom": "2026-12-04",
       "until": null,
       "capabilities": {
         "input": [
@@ -5803,8 +5804,8 @@
         "output": [
           "text"
         ],
-        "reasoning": true,
-        "toolCall": true
+        "reasoning": false,
+        "toolCall": false
       },
       "note": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
     },
