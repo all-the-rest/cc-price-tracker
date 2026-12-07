@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T01:57:43.703Z",
+  "fetchedAt": "2026-12-07T11:06:31.598Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -2019,7 +2019,7 @@
           "text"
         ],
         "reasoning": true,
-        "toolCall": false
+        "toolCall": true
       },
       "pattern": {
         "input": 800,
