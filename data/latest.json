@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T04:56:31.098Z",
+  "fetchedAt": "2026-12-09T15:08:26.997Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -171,60 +171,6 @@
         "output": 162
       },
       "tip": "Free while the preview lasts. Up to 1000 requests a day. Not routed under ZDR."
-    },
-    {
-      "id": "tinsel-alpha:free",
-      "name": "Tinsel Alpha",
-      "provider": null,
-      "category": "opensource",
-      "tier": null,
-      "contextWindow": 1048576,
-      "input": 0,
-      "output": 0,
-      "cachedRead": 0,
-      "cachedWrite": null,
-      "listInput": null,
-      "listOutput": null,
-      "listCachedRead": null,
-      "listCachedWrite": null,
-      "deal": {
-        "id": "tinsel-alpha-free",
-        "discountPercent": 100,
-        "free": true,
-        "expires": null,
-        "endsWhen": "while the stealth preview lasts",
-        "revertNote": null
-      },
-      "deprecated": false,
-      "availability": {
-        "go": true,
-        "goat": true,
-        "pro": true,
-        "provider": true,
-        "max": true,
-        "team": true
-      },
-      "allowances": {
-        "goat": null,
-        "pro": null
-      },
-      "capabilities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": true,
-        "toolCall": false
-      },
-      "pattern": {
-        "input": 800,
-        "cachedRead": 50000,
-        "output": 162
-      },
-      "tip": "Free while the preview lasts. No daily request limit. Not routed under ZDR."
     },
     {
       "id": "crux-alpha:free",
@@ -6061,23 +6007,6 @@
         "toolCall": false
       },
       "note": "Free while the preview lasts. Up to 1000 requests a day. Not routed under ZDR."
-    },
-    {
-      "id": "tinsel-alpha:free",
-      "name": "Tinsel Alpha",
-      "availableFrom": "2026-12-05",
-      "until": null,
-      "capabilities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": false,
-        "toolCall": false
-      },
-      "note": "Free while the preview lasts. No daily request limit. Not routed under ZDR."
     },
     {
       "id": "crux-alpha:free",
