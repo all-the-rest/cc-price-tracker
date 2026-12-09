@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T15:06:43.987Z",
+  "fetchedAt": "2026-12-09T04:56:31.098Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -385,6 +385,63 @@
         "output": 162
       },
       "tip": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
+    },
+    {
+      "id": "muse-ember-1.1:free",
+      "name": "Muse Ember 1.1",
+      "provider": null,
+      "category": "opensource",
+      "tier": null,
+      "contextWindow": 1048576,
+      "input": 0,
+      "output": 0,
+      "cachedRead": 0,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": {
+        "id": "muse-ember-1-1-free",
+        "discountPercent": 100,
+        "free": true,
+        "expires": "2026-12-15",
+        "endsWhen": "until December 15",
+        "revertNote": null
+      },
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": null,
+        "pro": null
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": "Free until December 15. Up to 1000 requests a day."
     },
     {
       "id": "tencent/hy4-flash",
@@ -4972,6 +5029,56 @@
       "tip": null
     },
     {
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "provider": "Meta",
+      "category": "opensource",
+      "tier": null,
+      "contextWindow": 1048576,
+      "input": 0.07,
+      "output": 0.35,
+      "cachedRead": 0.002,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 20,
+        "pro": 30
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": null
+    },
+    {
       "id": "muse-ember",
       "name": "Muse Ember",
       "provider": "Meta",
@@ -5552,7 +5659,7 @@
       "tip": null
     },
     {
-      "id": "subq-savant-1.4",
+      "id": "subq-savant-1.4:free",
       "name": "SubQ Savant 1.4",
       "provider": null,
       "category": "opensource",
@@ -5570,8 +5677,8 @@
         "id": "subq-savant-1-4-free",
         "discountPercent": 100,
         "free": true,
-        "expires": null,
-        "endsWhen": "while the free tier lasts",
+        "expires": "2026-12-13",
+        "endsWhen": "until 00:00 UTC on December 13",
         "revertNote": null
       },
       "deprecated": false,
@@ -5604,7 +5711,55 @@
         "cachedRead": 50000,
         "output": 162
       },
-      "tip": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
+      "tip": "Free until 00:00 UTC on December 13. Up to 2000 requests a day."
+    },
+    {
+      "id": "subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "provider": "Subquadratic",
+      "category": "opensource",
+      "tier": null,
+      "contextWindow": 4194304,
+      "input": 0.1,
+      "output": 0.5,
+      "cachedRead": 0.01,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 15,
+        "pro": 25
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": null
     },
     {
       "id": "inkling-2-small",
@@ -5976,9 +6131,30 @@
       "note": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
     },
     {
-      "id": "subq-savant-1.4",
+      "id": "muse-ember-1.1:free",
+      "name": "Muse Ember 1.1",
+      "availableFrom": "2026-12-09",
+      "until": null,
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "note": "Free until December 15. Up to 1000 requests a day."
+    },
+    {
+      "id": "subq-savant-1.4:free",
       "name": "SubQ Savant 1.4",
-      "availableFrom": "2026-12-07",
+      "availableFrom": "2026-12-09",
       "until": null,
       "capabilities": {
         "input": [
@@ -5992,7 +6168,7 @@
         "reasoning": true,
         "toolCall": true
       },
-      "note": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
+      "note": "Free until 00:00 UTC on December 13. Up to 2000 requests a day."
     },
     {
       "id": "typesafe/jev",
