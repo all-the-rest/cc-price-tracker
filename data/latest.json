@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T05:05:12.156Z",
+  "fetchedAt": "2026-12-10T15:02:18.939Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -270,7 +270,7 @@
           "text"
         ],
         "reasoning": true,
-        "toolCall": false
+        "toolCall": true
       },
       "pattern": {
         "input": 800,
@@ -6037,8 +6037,8 @@
         "output": [
           "text"
         ],
-        "reasoning": false,
-        "toolCall": false
+        "reasoning": true,
+        "toolCall": true
       },
       "note": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
     },
