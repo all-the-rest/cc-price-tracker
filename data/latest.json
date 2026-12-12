@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T15:02:18.939Z",
+  "fetchedAt": "2026-12-12T05:09:56.051Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -387,7 +387,7 @@
         "cachedRead": 50000,
         "output": 162
       },
-      "tip": "Free until December 15. Up to 1000 requests a day."
+      "tip": "Free until December 15. No daily request limit."
     },
     {
       "id": "tencent/hy4-flash",
@@ -3804,6 +3804,55 @@
       "tip": "Rates shown are the ≤ 272K tokens band; > 272K tokens bills $20.00 input / $75.00 output / $2.00 cache read / $25.00 cache write (per 1M tokens)."
     },
     {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "category": "premium",
+      "tier": "Standard / Long context",
+      "contextWindow": 1050000,
+      "input": 8,
+      "output": 40,
+      "cachedRead": 0.4,
+      "cachedWrite": 10,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": false,
+        "goat": false,
+        "pro": false,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 20,
+        "pro": 20
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": "Rates shown are the ≤ 272K tokens band; > 272K tokens bills $16.00 input / $60.00 output / $0.80 cache read / $20.00 cache write (per 1M tokens)."
+    },
+    {
       "id": "gpt-6.2-astra",
       "name": "GPT-6.2 Astra",
       "provider": "OpenAI",
@@ -6078,7 +6127,7 @@
         "reasoning": true,
         "toolCall": true
       },
-      "note": "Free until December 15. Up to 1000 requests a day."
+      "note": "Free until December 15. No daily request limit."
     },
     {
       "id": "subq-savant-1.4:free",
