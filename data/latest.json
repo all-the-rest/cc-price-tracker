@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T19:00:25.597Z",
+  "fetchedAt": "2026-12-15T05:08:29.193Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -1972,8 +1972,8 @@
         "team": true
       },
       "allowances": {
-        "goat": 60,
-        "pro": 70
+        "goat": 45,
+        "pro": 55
       },
       "capabilities": {
         "input": [
@@ -1984,7 +1984,7 @@
           "text"
         ],
         "reasoning": true,
-        "toolCall": false
+        "toolCall": true
       },
       "pattern": {
         "input": 800,
@@ -2019,18 +2019,19 @@
         "team": true
       },
       "allowances": {
-        "goat": 60,
-        "pro": 70
+        "goat": 45,
+        "pro": 55
       },
       "capabilities": {
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
         ],
-        "reasoning": false,
-        "toolCall": false
+        "reasoning": true,
+        "toolCall": true
       },
       "pattern": {
         "input": 800,
@@ -2354,8 +2355,8 @@
         "team": true
       },
       "allowances": {
-        "goat": 70,
-        "pro": 80
+        "goat": 15,
+        "pro": 25
       },
       "capabilities": {
         "input": [
@@ -5661,15 +5662,22 @@
       "category": "opensource",
       "tier": null,
       "contextWindow": 4194304,
-      "input": 0.1,
-      "output": 0.5,
-      "cachedRead": 0.01,
+      "input": 0,
+      "output": 0,
+      "cachedRead": 0,
       "cachedWrite": null,
-      "listInput": null,
-      "listOutput": null,
-      "listCachedRead": null,
+      "listInput": 0.1,
+      "listOutput": 0.5,
+      "listCachedRead": 0.01,
       "listCachedWrite": null,
-      "deal": null,
+      "deal": {
+        "id": "subq-savant-1-4-free",
+        "discountPercent": 100,
+        "free": true,
+        "expires": "2026-12-17",
+        "endsWhen": "until 00:00 PST on December 17",
+        "revertNote": null
+      },
       "deprecated": false,
       "availability": {
         "go": true,
@@ -5700,7 +5708,7 @@
         "cachedRead": 50000,
         "output": 162
       },
-      "tip": "Free until 00:00 UTC on December 13. Up to 2000 requests a day."
+      "tip": "Free until 00:00 PST on December 17 (08:00 UTC). Up to 1000 requests a day."
     },
     {
       "id": "subq-savant-1.4",
@@ -6140,7 +6148,7 @@
         "reasoning": true,
         "toolCall": true
       },
-      "note": "Free until 00:00 UTC on December 13. Up to 2000 requests a day."
+      "note": "Free until 00:00 PST on December 17 (08:00 UTC). Up to 1000 requests a day."
     },
     {
       "id": "typesafe/jev",
