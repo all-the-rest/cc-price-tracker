@@ -60,7 +60,8 @@ Status-Tracking für den Aufbau. Upstream: `all-the-rest/ocgo-price-tracker` (@ 
 - [ ] Zeilen-Details: Rank + Name + Requests + Preis (Breite 1080px begrenzt keine weiteren Felder).
 
 ## Phase 7: Datengetriebene Peak-Regeln (Spezifikation 2026-09-30)
-Verbindliche Spezifikation: Peak-Regeln aller Tracker-Repos (`peak-spec.md`). `peakHours` wird durch
+Verbindlicher Datenvertrag: `src/types.ts`; die Producer-Zod-Schemas stehen in
+`scripts/scrape.mjs` (`PeakRuleSchema`, `HolidayCalendarSchema`). `peakHours` wird durch
 `peakRules` ersetzt; der Wochentags-Scope kommt aus der Quelle (commandcode-Doku:
 `"01–04 & 06–10 UTC, Mon–Fri"` + FAQ „Saturday and Sunday are charged completely off-peak").
 **Nutzerentscheidung (bindend): strikt quellenbindend — keine Feiertagsdaten** (die Quelle nennt keine).
