@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T13:04:01.674Z",
+  "fetchedAt": "2026-12-15T17:07:07.624Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -191,8 +191,8 @@
         "id": "crux-alpha-free",
         "discountPercent": 100,
         "free": true,
-        "expires": null,
-        "endsWhen": "while the stealth preview lasts",
+        "expires": "2026-12-22",
+        "endsWhen": "until 00:00 UTC on December 22",
         "revertNote": null
       },
       "deprecated": false,
@@ -224,7 +224,7 @@
         "cachedRead": 50000,
         "output": 162
       },
-      "tip": "Free while the preview lasts. Up to 400 requests a day. Not routed under ZDR."
+      "tip": "Free until 00:00 UTC on December 22. Up to 500 requests a day. Not routed under ZDR."
     },
     {
       "id": "flint-v1.1:free",
@@ -331,63 +331,6 @@
         "output": 162
       },
       "tip": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
-    },
-    {
-      "id": "muse-ember-1.1:free",
-      "name": "Muse Ember 1.1",
-      "provider": null,
-      "category": "opensource",
-      "tier": null,
-      "contextWindow": 1048576,
-      "input": 0,
-      "output": 0,
-      "cachedRead": 0,
-      "cachedWrite": null,
-      "listInput": null,
-      "listOutput": null,
-      "listCachedRead": null,
-      "listCachedWrite": null,
-      "deal": {
-        "id": "muse-ember-1-1-free",
-        "discountPercent": 100,
-        "free": true,
-        "expires": "2026-12-15",
-        "endsWhen": "until December 15",
-        "revertNote": null
-      },
-      "deprecated": false,
-      "availability": {
-        "go": true,
-        "goat": true,
-        "pro": true,
-        "provider": true,
-        "max": true,
-        "team": true
-      },
-      "allowances": {
-        "goat": null,
-        "pro": null
-      },
-      "capabilities": {
-        "input": [
-          "text",
-          "image",
-          "video",
-          "pdf",
-          "audio"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": true,
-        "toolCall": true
-      },
-      "pattern": {
-        "input": 800,
-        "cachedRead": 50000,
-        "output": 162
-      },
-      "tip": "Free until December 15. No daily request limit."
     },
     {
       "id": "tencent/hy4-flash",
@@ -601,8 +544,8 @@
         "team": true
       },
       "allowances": {
-        "goat": 20,
-        "pro": 30
+        "goat": 50,
+        "pro": 60
       },
       "capabilities": {
         "input": [
@@ -6073,7 +6016,7 @@
         "reasoning": false,
         "toolCall": false
       },
-      "note": "Free while the preview lasts. Up to 400 requests a day. Not routed under ZDR."
+      "note": "Free until 00:00 UTC on December 22. Up to 500 requests a day. Not routed under ZDR."
     },
     {
       "id": "flint-v1.1:free",
@@ -6108,27 +6051,6 @@
         "toolCall": false
       },
       "note": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
-    },
-    {
-      "id": "muse-ember-1.1:free",
-      "name": "Muse Ember 1.1",
-      "availableFrom": "2026-12-09",
-      "until": null,
-      "capabilities": {
-        "input": [
-          "text",
-          "image",
-          "video",
-          "pdf",
-          "audio"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": true,
-        "toolCall": true
-      },
-      "note": "Free until December 15. No daily request limit."
     },
     {
       "id": "subq-savant-1.4:free",
