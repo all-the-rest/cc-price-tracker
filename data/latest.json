@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T05:05:08.563Z",
+  "fetchedAt": "2026-12-16T19:01:29.059Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -1072,8 +1072,8 @@
         "team": true
       },
       "allowances": {
-        "goat": 70,
-        "pro": 80
+        "goat": 60,
+        "pro": 70
       },
       "capabilities": {
         "input": [
