@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T17:07:07.624Z",
+  "fetchedAt": "2026-12-16T05:05:08.563Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -119,6 +119,100 @@
     }
   ],
   "models": [
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "category": "opensource",
+      "tier": "off-peak",
+      "contextWindow": 1000000,
+      "input": 0.15,
+      "output": 0.6,
+      "cachedRead": 0.003,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 100,
+        "pro": 110
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": null
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214-peak",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "category": "opensource",
+      "tier": "peak",
+      "contextWindow": 1000000,
+      "input": 0.3,
+      "output": 1.2,
+      "cachedRead": 0.006,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 100,
+        "pro": 110
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": null
+    },
     {
       "id": "glyph-cluster:free",
       "name": "Glyph Cluster",
@@ -6090,6 +6184,36 @@
     }
   ],
   "peakRules": {
+    "deepseekv41flash1214": {
+      "timezone": "Asia/Shanghai",
+      "peak": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "windowsUtc": [
+          [
+            1,
+            4
+          ],
+          [
+            6,
+            10
+          ]
+        ]
+      },
+      "offPeak": {
+        "days": [
+          6,
+          7
+        ],
+        "allDay": true
+      },
+      "effectiveFrom": "2026-08-16T16:00:00Z"
+    },
     "deepseekv4prolatest": {
       "timezone": "Asia/Shanghai",
       "peak": {
