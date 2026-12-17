@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T09:09:30.344Z",
+  "fetchedAt": "2026-12-17T23:44:21.188Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -5549,6 +5549,100 @@
       "tip": null
     },
     {
+      "id": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "provider": "Mistral AI",
+      "category": "opensource",
+      "tier": null,
+      "contextWindow": 1048576,
+      "input": 0.21,
+      "output": 0.6,
+      "cachedRead": 0.025,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 15,
+        "pro": 25
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": null
+    },
+    {
+      "id": "mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "provider": "Mistral AI",
+      "category": "opensource",
+      "tier": null,
+      "contextWindow": 1048576,
+      "input": 0.105,
+      "output": 0.3,
+      "cachedRead": 0.0125,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 15,
+        "pro": 25
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": null
+    },
+    {
       "id": "ergo-1.0",
       "name": "Ergo 1.0",
       "provider": "Amazon",
@@ -5593,61 +5687,6 @@
         "output": 162
       },
       "tip": null
-    },
-    {
-      "id": "subq-savant-1.4:free",
-      "name": "SubQ Savant 1.4",
-      "provider": null,
-      "category": "opensource",
-      "tier": null,
-      "contextWindow": 4194304,
-      "input": 0,
-      "output": 0,
-      "cachedRead": 0,
-      "cachedWrite": null,
-      "listInput": 0.1,
-      "listOutput": 0.5,
-      "listCachedRead": 0.01,
-      "listCachedWrite": null,
-      "deal": {
-        "id": "subq-savant-1-4-free",
-        "discountPercent": 100,
-        "free": true,
-        "expires": "2026-12-17",
-        "endsWhen": "until 00:00 PST on December 17",
-        "revertNote": null
-      },
-      "deprecated": false,
-      "availability": {
-        "go": true,
-        "goat": true,
-        "pro": true,
-        "provider": true,
-        "max": true,
-        "team": true
-      },
-      "allowances": {
-        "goat": null,
-        "pro": null
-      },
-      "capabilities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": true,
-        "toolCall": true
-      },
-      "pattern": {
-        "input": 800,
-        "cachedRead": 50000,
-        "output": 162
-      },
-      "tip": "Free until 00:00 PST on December 17 (08:00 UTC). Up to 1000 requests a day."
     },
     {
       "id": "subq-savant-1.4",
@@ -6048,25 +6087,6 @@
         "toolCall": false
       },
       "note": "Free while the free tier lasts. Up to 1000 requests a day. Not routed under ZDR."
-    },
-    {
-      "id": "subq-savant-1.4:free",
-      "name": "SubQ Savant 1.4",
-      "availableFrom": "2026-12-09",
-      "until": null,
-      "capabilities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": true,
-        "toolCall": true
-      },
-      "note": "Free until 00:00 PST on December 17 (08:00 UTC). Up to 1000 requests a day."
     },
     {
       "id": "typesafe/jev",
