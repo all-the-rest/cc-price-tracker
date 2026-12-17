@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T01:29:42.957Z",
+  "fetchedAt": "2026-12-17T07:04:14.170Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -10,7 +10,7 @@
       "name": "Go",
       "priceMonthly": 1,
       "creditsMonthly": 10,
-      "requestEstimate": 9000,
+      "requestEstimate": 26000,
       "apiAccess": false,
       "apiAccessSourceUrl": "https://commandcode.ai/docs/plans/go",
       "limits": {
@@ -27,7 +27,7 @@
       "name": "GOAT",
       "priceMonthly": 10,
       "creditsMonthly": 100,
-      "requestEstimate": 75000,
+      "requestEstimate": 256000,
       "apiAccess": true,
       "apiAccessSourceUrl": "https://commandcode.ai/docs/plans/goat",
       "limits": {
@@ -44,7 +44,7 @@
       "name": "Pro",
       "priceMonthly": 20,
       "creditsMonthly": 110,
-      "requestEstimate": 100000,
+      "requestEstimate": 282000,
       "apiAccess": true,
       "apiAccessSourceUrl": "https://commandcode.ai/docs/plans/pro",
       "limits": {
@@ -61,7 +61,7 @@
       "name": "Max 10×",
       "priceMonthly": 100,
       "creditsMonthly": 150,
-      "requestEstimate": 230000,
+      "requestEstimate": 385000,
       "apiAccess": true,
       "apiAccessSourceUrl": "https://commandcode.ai/docs/plans/max",
       "limits": {
@@ -78,7 +78,7 @@
       "name": "Max 20×",
       "priceMonthly": 200,
       "creditsMonthly": 300,
-      "requestEstimate": 370000,
+      "requestEstimate": 769000,
       "apiAccess": true,
       "apiAccessSourceUrl": "https://commandcode.ai/docs/plans/max",
       "limits": {
@@ -95,7 +95,7 @@
       "name": "Team Pro",
       "priceMonthly": 40,
       "creditsMonthly": 40,
-      "requestEstimate": 35000,
+      "requestEstimate": 103000,
       "apiAccess": true,
       "apiAccessSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
       "limits": {
