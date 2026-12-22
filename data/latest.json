@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T19:00:43.191Z",
+  "fetchedAt": "2026-12-22T02:16:39.772Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -120,8 +120,8 @@
   ],
   "models": [
     {
-      "id": "deepseek-v4.1-flash-1214",
-      "name": "DeepSeek V4.1 Flash 1214",
+      "id": "deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash 1214 (latest)",
       "provider": "DeepSeek",
       "category": "opensource",
       "tier": "off-peak",
@@ -167,8 +167,8 @@
       "tip": null
     },
     {
-      "id": "deepseek-v4.1-flash-1214-peak",
-      "name": "DeepSeek V4.1 Flash 1214",
+      "id": "deepseek-v4.1-flash-peak",
+      "name": "DeepSeek V4.1 Flash 1214 (latest)",
       "provider": "DeepSeek",
       "category": "opensource",
       "tier": "peak",
@@ -265,60 +265,6 @@
         "output": 162
       },
       "tip": "Free while the preview lasts. Up to 1000 requests a day. Not routed under ZDR."
-    },
-    {
-      "id": "crux-alpha:free",
-      "name": "Crux Alpha",
-      "provider": null,
-      "category": "opensource",
-      "tier": null,
-      "contextWindow": 1048576,
-      "input": 0,
-      "output": 0,
-      "cachedRead": 0,
-      "cachedWrite": null,
-      "listInput": null,
-      "listOutput": null,
-      "listCachedRead": null,
-      "listCachedWrite": null,
-      "deal": {
-        "id": "crux-alpha-free",
-        "discountPercent": 100,
-        "free": true,
-        "expires": "2026-12-22",
-        "endsWhen": "until 00:00 UTC on December 22",
-        "revertNote": null
-      },
-      "deprecated": false,
-      "availability": {
-        "go": true,
-        "goat": true,
-        "pro": true,
-        "provider": true,
-        "max": true,
-        "team": true
-      },
-      "allowances": {
-        "goat": null,
-        "pro": null
-      },
-      "capabilities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": true,
-        "toolCall": false
-      },
-      "pattern": {
-        "input": 800,
-        "cachedRead": 50000,
-        "output": 162
-      },
-      "tip": "Free until 00:00 UTC on December 22. Up to 500 requests a day. Not routed under ZDR."
     },
     {
       "id": "flint-v1.1:free",
@@ -1890,100 +1836,6 @@
       "tip": null
     },
     {
-      "id": "deepseek-v4.1-flash",
-      "name": "DeepSeek V4.1 Flash (latest)",
-      "provider": "DeepSeek",
-      "category": "opensource",
-      "tier": "off-peak",
-      "contextWindow": 1000000,
-      "input": 0.15,
-      "output": 0.6,
-      "cachedRead": 0.003,
-      "cachedWrite": null,
-      "listInput": null,
-      "listOutput": null,
-      "listCachedRead": null,
-      "listCachedWrite": null,
-      "deal": null,
-      "deprecated": false,
-      "availability": {
-        "go": true,
-        "goat": true,
-        "pro": true,
-        "provider": true,
-        "max": true,
-        "team": true
-      },
-      "allowances": {
-        "goat": 100,
-        "pro": 110
-      },
-      "capabilities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": true,
-        "toolCall": true
-      },
-      "pattern": {
-        "input": 800,
-        "cachedRead": 50000,
-        "output": 162
-      },
-      "tip": "The new DeepSeek V4.1 Flash 1017 is live."
-    },
-    {
-      "id": "deepseek-v4.1-flash-peak",
-      "name": "DeepSeek V4.1 Flash (latest)",
-      "provider": "DeepSeek",
-      "category": "opensource",
-      "tier": "peak",
-      "contextWindow": 1000000,
-      "input": 0.3,
-      "output": 1.2,
-      "cachedRead": 0.006,
-      "cachedWrite": null,
-      "listInput": null,
-      "listOutput": null,
-      "listCachedRead": null,
-      "listCachedWrite": null,
-      "deal": null,
-      "deprecated": false,
-      "availability": {
-        "go": true,
-        "goat": true,
-        "pro": true,
-        "provider": true,
-        "max": true,
-        "team": true
-      },
-      "allowances": {
-        "goat": 100,
-        "pro": 110
-      },
-      "capabilities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": true,
-        "toolCall": true
-      },
-      "pattern": {
-        "input": 800,
-        "cachedRead": 50000,
-        "output": 162
-      },
-      "tip": "The new DeepSeek V4.1 Flash 1017 is live."
-    },
-    {
       "id": "deepseek-v4.1-flash-fast",
       "name": "DeepSeek V4.1 Flash Fast (latest)",
       "provider": "DeepSeek",
@@ -3362,6 +3214,54 @@
       "tip": null
     },
     {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "category": "premium",
+      "tier": null,
+      "contextWindow": 1000000,
+      "input": 4,
+      "output": 20,
+      "cachedRead": 0.2,
+      "cachedWrite": 5,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": false,
+        "goat": false,
+        "pro": false,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 20,
+        "pro": 20
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": null
+    },
+    {
       "id": "claude-opus-5-5",
       "name": "Claude Opus 5.5",
       "provider": "Anthropic",
@@ -3532,6 +3432,54 @@
       },
       "allowances": {
         "goat": 20,
+        "pro": 20
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": true
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": null
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "category": "opensource",
+      "tier": null,
+      "contextWindow": 1000000,
+      "input": 2,
+      "output": 10,
+      "cachedRead": 0.1,
+      "cachedWrite": 2.5,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": null,
+      "deprecated": false,
+      "availability": {
+        "go": false,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": 10,
         "pro": 20
       },
       "capabilities": {
@@ -6134,23 +6082,6 @@
       "note": "Free while the preview lasts. Up to 1000 requests a day. Not routed under ZDR."
     },
     {
-      "id": "crux-alpha:free",
-      "name": "Crux Alpha",
-      "availableFrom": "2026-12-08",
-      "until": null,
-      "capabilities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": false,
-        "toolCall": false
-      },
-      "note": "Free until 00:00 UTC on December 22. Up to 500 requests a day. Not routed under ZDR."
-    },
-    {
       "id": "flint-v1.1:free",
       "name": "Flint 1.1",
       "availableFrom": "2026-12-04",
@@ -6203,7 +6134,7 @@
     }
   ],
   "peakRules": {
-    "deepseekv41flash1214": {
+    "deepseekv41flash1214latest": {
       "timezone": "Asia/Shanghai",
       "peak": {
         "days": [
@@ -6294,36 +6225,6 @@
       "effectiveFrom": "2026-08-16T16:00:00Z"
     },
     "deepseekv4flashvisionexp": {
-      "timezone": "Asia/Shanghai",
-      "peak": {
-        "days": [
-          1,
-          2,
-          3,
-          4,
-          5
-        ],
-        "windowsUtc": [
-          [
-            1,
-            4
-          ],
-          [
-            6,
-            10
-          ]
-        ]
-      },
-      "offPeak": {
-        "days": [
-          6,
-          7
-        ],
-        "allDay": true
-      },
-      "effectiveFrom": "2026-08-16T16:00:00Z"
-    },
-    "deepseekv41flashlatest": {
       "timezone": "Asia/Shanghai",
       "peak": {
         "days": [
