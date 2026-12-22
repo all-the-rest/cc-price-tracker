@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T02:16:39.772Z",
+  "fetchedAt": "2026-12-22T19:10:20.393Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -265,6 +265,60 @@
         "output": 162
       },
       "tip": "Free while the preview lasts. Up to 1000 requests a day. Not routed under ZDR."
+    },
+    {
+      "id": "crux-alpha:free",
+      "name": "Crux Alpha",
+      "provider": null,
+      "category": "opensource",
+      "tier": null,
+      "contextWindow": 1048576,
+      "input": 0,
+      "output": 0,
+      "cachedRead": 0,
+      "cachedWrite": null,
+      "listInput": null,
+      "listOutput": null,
+      "listCachedRead": null,
+      "listCachedWrite": null,
+      "deal": {
+        "id": "crux-alpha-free",
+        "discountPercent": 100,
+        "free": true,
+        "expires": "2027-01-05",
+        "endsWhen": "until 00:00 UTC on January 5",
+        "revertNote": null
+      },
+      "deprecated": false,
+      "availability": {
+        "go": true,
+        "goat": true,
+        "pro": true,
+        "provider": true,
+        "max": true,
+        "team": true
+      },
+      "allowances": {
+        "goat": null,
+        "pro": null
+      },
+      "capabilities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": true,
+        "toolCall": false
+      },
+      "pattern": {
+        "input": 800,
+        "cachedRead": 50000,
+        "output": 162
+      },
+      "tip": "Free until 00:00 UTC on January 5. Up to 1000 requests a day. Not routed under ZDR."
     },
     {
       "id": "flint-v1.1:free",
@@ -5717,13 +5771,14 @@
       "capabilities": {
         "input": [
           "text",
-          "image"
+          "image",
+          "pdf"
         ],
         "output": [
           "text"
         ],
         "reasoning": true,
-        "toolCall": false
+        "toolCall": true
       },
       "pattern": {
         "input": 800,
@@ -6080,6 +6135,23 @@
         "toolCall": false
       },
       "note": "Free while the preview lasts. Up to 1000 requests a day. Not routed under ZDR."
+    },
+    {
+      "id": "crux-alpha:free",
+      "name": "Crux Alpha",
+      "availableFrom": "2026-12-22",
+      "until": null,
+      "capabilities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": false,
+        "toolCall": false
+      },
+      "note": "Free until 00:00 UTC on January 5. Up to 1000 requests a day. Not routed under ZDR."
     },
     {
       "id": "flint-v1.1:free",
