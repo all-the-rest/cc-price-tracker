@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T07:04:48.538Z",
+  "fetchedAt": "2026-12-28T00:05:40.501Z",
   "sourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "plansSourceUrl": "https://commandcode.ai/docs/resources/pricing-limits",
   "capabilitiesSourceUrl": "https://models.dev/api.json",
@@ -813,54 +813,6 @@
       "input": 1.9,
       "output": 8,
       "cachedRead": 0.38,
-      "cachedWrite": null,
-      "listInput": null,
-      "listOutput": null,
-      "listCachedRead": null,
-      "listCachedWrite": null,
-      "deal": null,
-      "deprecated": false,
-      "availability": {
-        "go": true,
-        "goat": true,
-        "pro": true,
-        "provider": true,
-        "max": true,
-        "team": true
-      },
-      "allowances": {
-        "goat": 20,
-        "pro": 30
-      },
-      "capabilities": {
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ],
-        "reasoning": true,
-        "toolCall": true
-      },
-      "pattern": {
-        "input": 800,
-        "cachedRead": 50000,
-        "output": 162
-      },
-      "tip": null
-    },
-    {
-      "id": "kimi-k2.6",
-      "name": "Kimi K2.6",
-      "provider": "Moonshot AI",
-      "category": "opensource",
-      "tier": null,
-      "contextWindow": 256000,
-      "input": 0.95,
-      "output": 4,
-      "cachedRead": 0.16,
       "cachedWrite": null,
       "listInput": null,
       "listOutput": null,
@@ -2036,9 +1988,9 @@
       "category": "opensource",
       "tier": null,
       "contextWindow": 1048576,
-      "input": 1.2,
-      "output": 4.8,
-      "cachedRead": 0.024,
+      "input": 0.375,
+      "output": 1.5,
+      "cachedRead": 0.0075,
       "cachedWrite": null,
       "listInput": null,
       "listOutput": null,
