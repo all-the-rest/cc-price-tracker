@@ -1,5 +1,7 @@
 import { test, before } from "node:test";
 import assert from "node:assert/strict";
+import { gen, property } from "@anomaly/tear/pbt";
+import { propTest } from "@anomaly/tear/pbt/node";
 import { readFileSync, readdirSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -195,3 +197,69 @@ test("Team Pro share links round-trip without falling back to GOAT", () => {
   const params = ssr.shareToParams(config);
   assert.equal(ssr.shareFromParams(params).plan, "team-pro");
 });
+
+// Independent synthetic allowance cases, including zero as a present value
+// rather than a missing override. Do not rely on the current catalog data.
+const allowanceInput = gen.tuple(
+  gen.int({ min: 0, max: 3 }),
+  gen.int({ min: 0, max: 3 }),
+  gen.int({ min: 1, max: 1000 }),
+  gen.int({ min: 1, max: 1000 }),
+  gen.int({ min: 1, max: 1000 }),
+);
+
+propTest("Allowance-Priorität: Modell vor Plan-Default vor Credits",
+  { maxRuns: 100 },
+  property(allowanceInput, ([planIndex, mode, override, fallback, credits]) => {
+    const id = ["goat", "pro", "go", "max10"][planIndex];
+    const modelSpecific = id === "goat" || id === "pro";
+    const selected = modelSpecific && mode < 2 ? (mode === 0 ? override : 0) : null;
+    const defaultAllowance = modelSpecific && mode < 3 ? fallback : null;
+    const expected = modelSpecific ? [override, 0, fallback, credits][mode] : credits;
+    const plan = { id, priceMonthly: 10, creditsMonthly: credits, defaultAllowance };
+    const model = { input: 1, output: 2, cachedRead: .5, cachedWrite: null,
+      pattern: { input: 800, cachedRead: 50_000, output: 162 },
+      allowances: { goat: id === "goat" ? selected : 123, pro: id === "pro" ? selected : 456 } };
+    assert.equal(ssr.usageOf(model, plan), expected);
+    const listCost = ssr.requestCost(model, "list", plan);
+    assert.ok(listCost > 0);
+    for (const basis of ["list", "full", "paid"]) {
+      assert.equal(ssr.requestsPerMonth(model, basis, plan), expected === 0 ? null : expected / listCost);
+    }
+    assert.equal(ssr.fieldPrice(model, "input", "full", plan) === null, expected === 0);
+    assert.equal(ssr.fieldPrice(model, "input", "paid", plan) === null, expected === 0);
+  }).example([[0, 0, 30, 50, 80]]).example([[1, 1, 30, 50, 80]])
+    .example([[0, 2, 30, 50, 80]]).example([[1, 3, 30, 50, 80]])
+    .example([[2, 0, 30, 50, 80]]),
+);
+
+// This tracker differs from OpenCode Go: Stripe fees add a fixed and variable
+// amount, and full-credit field prices are rounded to four decimal places.
+// Use integral tenths of a cent for values away from exact half-cent ties
+// (the existing fixture tests characterize those separately).
+const feeInput = gen.tuple(
+  gen.int({ min: 0, max: 39 }).map((n) => 5 * n + 1),
+  gen.int({ min: 1, max: 1000 }),
+  gen.int({ min: 1, max: 1000 }),
+  gen.int({ min: 1, max: 1000 }),
+);
+
+propTest("Gebühr wird auf Cent gerundet, Volles Guthaben auf vier Preis-Nachkommastellen",
+  { maxRuns: 100 },
+  property(feeInput, ([price, rawCents, usage, credits]) => {
+    const feeCents = Math.floor((46 * price + 320) / 10);
+    const model = { input: rawCents / 100, allowances: { goat: usage, pro: null } };
+    const plan = { id: "goat", priceMonthly: price, creditsMonthly: credits, defaultAllowance: null };
+    assert.equal(ssr.processingFee(price), feeCents / 100);
+    const paid = price + feeCents / 100;
+    assert.equal(ssr.actualPaid(plan), paid);
+    const paidPrice = ssr.fieldPrice(model, "input", "paid", plan);
+    const expectedPaid = rawCents * (price * 100 + feeCents) / (10_000 * usage);
+    assert.ok(Math.abs(paidPrice - expectedPaid) <= Math.abs(expectedPaid) * 1e-12);
+    const fullPrice = ssr.fieldPrice(model, "input", "full", plan);
+    const expectedFull = rawCents * credits / (100 * usage);
+    const tolerance = 0.00005 + Math.abs(expectedFull) * 1e-12;
+    assert.ok(Math.abs(fullPrice - expectedFull) <= tolerance);
+    assert.ok(Math.abs(fullPrice * 10_000 - Math.round(fullPrice * 10_000)) < 1e-7);
+  }).example([[1, 100, 30, 80]]).example([[196, 500, 7, 300]]),
+);

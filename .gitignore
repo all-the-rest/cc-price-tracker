@@ -9,3 +9,5 @@ tests/.ssr-allowance/
 test-results/
 playwright-report/
 public/share/og.png
+
+.tear-failures/
